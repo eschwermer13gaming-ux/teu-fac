@@ -1,0 +1,14 @@
+-proc:none
+-Xmaxerrs
+100000
+-d
+/tmp/jout
+src/main/java/com/shenanigans/Domain.java
+src/main/java/com/shenanigans/Fighters.java
+src/main/java/com/shenanigans/Net.java
+src/main/java/com/shenanigans/Domains.java
+src/main/java/com/shenanigans/Shenanigans.java
+src/main/java/com/shenanigans/client/ShenanigansClient.java
+src/main/java/com/shenanigans/PlayerData.java
+src/main/java/com/shenanigans/Abilities.java
+src/main/java/com/shenanigans/Combat.java
